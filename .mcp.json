@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nerkh": {
+      "type": "http",
+      "url": "https://api.nerkh.org/mcp"
+    }
+  }
+}

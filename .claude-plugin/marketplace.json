@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nerkh-marketplace",
+  "owner": {
+    "name": "Nerkh"
+  },
+  "metadata": {
+    "description": "Official Nerkh plugins for live Iranian Toman exchange rates and exchange shop comparisons."
+  },
+  "plugins": [
+    {
+      "name": "nerkh",
+      "source": "./",
+      "description": "Live Iranian Toman exchange rates, historical charts, and city exchange shop (sarafi) boards via Nerkh.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nerkh",
+        "url": "https://nerkh.org"
+      },
+      "homepage": "https://nerkh.org",
+      "license": "MIT",
+      "keywords": [
+        "iran",
+        "toman",
+        "rial",
+        "exchange-rates",
+        "currency",
+        "sarafi",
+        "nerkh"
+      ]
+    }
+  ]
+}
