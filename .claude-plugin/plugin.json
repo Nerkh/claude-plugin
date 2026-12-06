@@ -1,13 +1,15 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "nerkh",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Live Iranian Toman exchange rates, historical charts, and city exchange shop (sarafi) boards via Nerkh.",
   "author": {
     "name": "Nerkh",
     "url": "https://nerkh.org"
   },
   "homepage": "https://nerkh.org",
+  "documentationUrl": "https://github.com/Nerkh/claude-plugin",
+  "supportUrl": "mailto:hello@nerkh.org",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://nerkh.org/privacy.html",
   "repository": "https://github.com/Nerkh/claude-plugin",
