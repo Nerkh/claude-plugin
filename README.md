@@ -18,6 +18,13 @@ Add this marketplace and install the plugin in Claude Code:
 /plugin install nerkh@nerkh-marketplace
 ```
 
+## Sign-in & Usage Limits
+
+On your first tool call, Claude prompts you to connect to Nerkh:
+
+- **Free (Email 6-digit code):** 15 tool calls / 5 hours and 60 / week.
+- **Pro (Nerkh Pro key):** 150 tool calls / 5 hours and 1,000 / week, plus `1y`/`all` history and full city exchange boards.
+
 ## Privacy
 
-Read-only public exchange rate queries with no user accounts or tracking. See the [Privacy Policy](https://nerkh.org/privacy.html).
+Your email address is used only to send the one-time 6-digit sign-in code. Nerkh never stores raw email addresses or Pro keys — only a one-way SHA-256 hash is kept to enforce fair-use quotas. See the [Privacy Policy](https://nerkh.org/privacy.html).
