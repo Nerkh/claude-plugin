@@ -12,7 +12,7 @@
       "name": "nerkh",
       "source": "./",
       "description": "Live Iranian Toman exchange rates, historical charts, and city exchange shop (sarafi) boards via Nerkh.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": {
         "name": "Nerkh",
         "url": "https://nerkh.org"
