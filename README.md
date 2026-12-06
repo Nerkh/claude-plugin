@@ -20,4 +20,4 @@ Add this marketplace and install the plugin in Claude Code:
 
 ## Privacy
 
-Read-only public exchange rate queries with no user accounts or tracking. See the [Privacy Policy](https://nerkh.org/privacy).
+Read-only public exchange rate queries with no user accounts or tracking. See the [Privacy Policy](https://nerkh.org/privacy.html).
