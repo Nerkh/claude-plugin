@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "nerkh",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Live Iranian Toman exchange rates, historical charts, and city exchange shop (sarafi) boards via Nerkh.",
   "author": {
     "name": "Nerkh",
