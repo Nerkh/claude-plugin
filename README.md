@@ -18,6 +18,10 @@ Add this marketplace and install the plugin in Claude Code:
 /plugin install nerkh@nerkh-marketplace
 ```
 
+## Use in ChatGPT
+
+Open [Nerkh in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b1634751a788191af88df4d65a9524c), add it, then sign in with your email code or your Nerkh Pro key.
+
 ## Use in Perplexity
 
 Perplexity has no plugin directory, so you add Nerkh yourself:
