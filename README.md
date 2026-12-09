@@ -18,6 +18,17 @@ Add this marketplace and install the plugin in Claude Code:
 /plugin install nerkh@nerkh-marketplace
 ```
 
+## Use in Perplexity
+
+Perplexity has no plugin directory, so you add Nerkh yourself:
+
+1. In Perplexity, open **Plugins**.
+2. Select **Add custom**, then **Import plugin or skill from GitHub**.
+3. Enter `https://github.com/Nerkh/claude-plugin`.
+4. Select **Connect**, then sign in with your email code or your Nerkh Pro key.
+
+Then ask a question, for example "What is the US dollar rate in Toman today?"
+
 ## Sign-in & Usage Limits
 
 On your first tool call, Claude prompts you to connect to Nerkh:
